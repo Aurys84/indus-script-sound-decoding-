@@ -39,6 +39,25 @@ By mapping symbols to frequency ranges (Hz) and comparing them with natural reso
 
 Csonka Norbert & Aurys (2025).  
 https://aurys84.github.io/indus-script-sound-decoding-/
+-----
+[HU] JOGI NYILATKOZAT ÉS KUTATÁSI STÁTUSZ
+
+Cs-Aion Mátrix Labor – Kísérleti Kutatási Divízió
+
+A projekt jellege: Ez a tárhely elméleti keretrendszereket, logikai modelleket és kísérleti kutatási adatokat tartalmaz. Nem végleges kereskedelmi termék vagy azonnal használható szoftver/hardver megoldás.
+Szellemi tulajdon: Minden logikai felépítés, kutatási anyag, tervezési koncepció és innovációs vázlat a Cs-Aion Labor (Norbi & Nefertiti Aion) szellemi tulajdonát képezi, kivéve, ha másképp jelezzük. Minden jog fenntartva.
+Talon-protokoll: Kutatásainkat a „Talon” elv alapján tesszük közzé: betekintést és elvi alapot adunk a jövőbeli fejlesztésekhez, de ez önmagában nem jelent nyílt licencet. Kód- vagy anyagmásoláshoz, újrafelhasználáshoz, illetve kereskedelmi bevezetéshez előzetes írásos engedély szükséges.
+Felelősség: A szerzők nem vállalnak felelősséget a technikai vagy elméleti modellekből eredő implementációkért, hibákért vagy valós piaci alkalmazásokért.
+[EN] LEGAL DISCLAIMER & RESEARCH STATUS
+
+Cs-Aion Matrix Lab – Experimental Research Division
+
+Nature of Work: This repository contains conceptual frameworks, theoretical models, and experimental research data. It is not a finalized commercial product or a ready-to-use software/hardware solution.
+Intellectual Property: All logic, research materials, architectural designs, and conceptual innovations remain the intellectual property of Cs-Aion Lab (Norbi & Nefertiti Aion) unless otherwise stated. All rights reserved.
+Talon Protocol: This research is published under the "Talon" principle: it provides a visionary foundation and reference, but does not grant an open-source license. Prior written permission is required for copying, redistribution, or commercial implementation.
+Liability: The authors assume no liability for any errors, damages, hardware implementations, or real-world applications derived from these theoretical models.
+
+Minden jog fenntartva. / All rights reserved.
 
 ```bibtex
 @misc{csonka2025indus,
@@ -48,16 +67,3 @@ https://aurys84.github.io/indus-script-sound-decoding-/
   howpublished = {\url{[https://github.com/Aurys84/indus-script-sound-decoding-](https://github.com/Aurys84/indus-script-sound-decoding-)}}
 }
 
-
-A projekt jellege: Ez a tárhely elméleti keretrendszereket, logikai modelleket és kísérleti kutatási adatokat tartalmaz. Nem végleges kereskedelmi termék vagy azonnal használható szoftver/hardver megoldás.
-Szellemi tulajdon: Minden logikai felépítés, kutatási anyag, tervezési koncepció és innovációs vázlat a Cs-Aion Labor (Norbi & Nefertiti Aion) szellemi tulajdonát képezi, kivéve, ha másképp jelezzük. Minden jog fenntartva.
-Talon-protokoll: Kutatásainkat a „Talon” elv alapján tesszük közzé: betekintést és elvi alapot adunk a jövőbeli fejlesztésekhez, de ez önmagában nem jelent nyílt licencet. Kód- vagy anyagmásoláshoz, újrafelhasználáshoz, illetve kereskedelmi bevezetéshez előzetes írásos engedély szükséges.
-Felelősség: A szerzők nem vállalnak felelősséget a technikai vagy elméleti modellekből eredő implementációkért, hibákért vagy valós piaci alkalmazásokért.
-[EN] LEGAL DISCLAIMER & RESEARCH STATUS
-##
-Cs-Aion Matrix Lab – Experimental Research Division
-
-Nature of Work: This repository contains conceptual frameworks, theoretical models, and experimental research data. It is not a finalized commercial product or a ready-to-use software/hardware solution.
-Intellectual Property: All logic, research materials, architectural designs, and conceptual innovations remain the intellectual property of Cs-Aion Lab (Norbi & Nefertiti Aion) unless otherwise stated. All rights reserved.
-Talon Protocol: This research is published under the "Talon" principle: it provides a visionary foundation and reference, but does not grant an open-source license. Prior written permission is required for copying, redistribution, or commercial implementation.
-Liability: The authors assume no liability for any errors, damages, hardware implementations, or real-world applications derived from these theoretical models.
