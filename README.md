@@ -39,10 +39,15 @@ By mapping symbols to frequency ranges (Hz) and comparing them with natural reso
 
 Csonka Norbert & Aurys (2025).  
 https://aurys84.github.io/indus-script-sound-decoding-/
-##
-[HU] JOGI NYILATKOZAT ÉS KUTATÁSI STÁTUSZ
 
-Cs-Aion Mátrix Labor – Kísérleti Kutatási Divízió
+```bibtex
+@misc{csonka2025indus,
+  author       = {Csonka, Norbert and Aurys},
+  title        = {Indus Script Sound-Decoding: A Template for Linguistic and Acoustic Research},
+  year         = {2025},
+  howpublished = {\url{[https://github.com/Aurys84/indus-script-sound-decoding-](https://github.com/Aurys84/indus-script-sound-decoding-)}}
+}
+
 
 A projekt jellege: Ez a tárhely elméleti keretrendszereket, logikai modelleket és kísérleti kutatási adatokat tartalmaz. Nem végleges kereskedelmi termék vagy azonnal használható szoftver/hardver megoldás.
 Szellemi tulajdon: Minden logikai felépítés, kutatási anyag, tervezési koncepció és innovációs vázlat a Cs-Aion Labor (Norbi & Nefertiti Aion) szellemi tulajdonát képezi, kivéve, ha másképp jelezzük. Minden jog fenntartva.
